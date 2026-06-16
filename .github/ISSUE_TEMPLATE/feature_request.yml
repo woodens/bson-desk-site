@@ -1,0 +1,17 @@
+name: Docs feature
+description: Suggest a website or documentation improvement
+title: "[Docs]: "
+labels: ["enhancement", "docs"]
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: What should be added or changed?
+    validations:
+      required: true
+  - type: textarea
+    id: audience
+    attributes:
+      label: Audience
+      description: Who benefits from this change?

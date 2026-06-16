@@ -1,0 +1,22 @@
+name: Docs bug
+description: Report an issue in the BSON Desk website or docs
+title: "[Docs bug]: "
+labels: ["bug", "docs"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What is wrong or confusing?
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Page URL or path
+      placeholder: /guide/connections
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected content
+      description: What should the page say or show?
