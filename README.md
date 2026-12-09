@@ -1,25 +1,33 @@
 # BSON Desk Site
 
-Website and documentation for BSON Desk.
+English and Simplified Chinese product site and user documentation for [BSON Desk](https://github.com/woodens/bson-desk), built with VitePress.
 
-## Status
+## Local development
 
-This repository is initialized for a VitePress documentation site. The site will publish product pages, install guides, security notes, changelog, roadmap, and download links for BSON Desk releases.
+Use Node.js 22 and npm:
 
-## Planned Stack
-
-- VitePress
-- Vue components for homepage and download cards
-- GitHub Pages or Cloudflare Pages deployment
-
-## Repository Setup
-
-After GitHub CLI authentication is available:
-
-```bash
-gh repo create bson-desk-site --public --source . --remote origin --description "Website and documentation for BSON Desk"
-git push -u origin main
+```sh
+npm ci
+npm run dev
 ```
+
+Open `http://localhost:5173/bson-desk-site/` for English or append `zh/` for Simplified Chinese.
+
+## Production build
+
+```sh
+npm run build
+npm test
+npm run preview
+```
+
+The preview URL is `http://localhost:4173/bson-desk-site/`. The production output is in `docs/.vitepress/dist/`.
+
+## GitHub Pages
+
+Select **GitHub Actions** under **Settings → Pages → Build and deployment → Source**. The [Pages workflow](.github/workflows/pages.yml) checks pull requests and deploys successful `main` builds to the `/bson-desk-site/` project path. It can also be run manually from `main`.
+
+Before adding installer links, verify published assets with `gh release list -R woodens/bson-desk` and `gh release view TAG -R woodens/bson-desk --json isDraft,isPrerelease,assets`. Update both download pages and the platform cards when available. The homepages use `docs/public/images/workbench.png`; use sample data for any replacement and update the screenshot dimensions in the component and build check together.
 
 ## License
 

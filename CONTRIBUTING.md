@@ -14,8 +14,8 @@ Thanks for helping improve the BSON Desk website and docs.
 Run:
 
 ```bash
+npm ci
 npm run build
+npm test
 git diff --check
 ```
-
-The build command will become available after the VitePress scaffold is added.
