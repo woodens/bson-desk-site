@@ -12,6 +12,6 @@
     "test": "node scripts/check-build.mjs"
   },
   "devDependencies": {
-    "vitepress": "1.6.4"
+    "vitepress": "2.0.0-alpha.21"
   }
 }
