@@ -15,7 +15,7 @@ BSON Desk 是采用 Apache-2.0 许可证的独立 MongoDB 桌面客户端。公�
 - 匹配总数和分页导航控件。
 - 查看完整文档，使用 MongoDB 扩展 JSON 编辑，以及插入、复制和确认后删除单条文档。
 - 查看只读索引信息，恢复或重跑最近最多 50 条成功查询。
-
 - [Extended JSON 文件导入导出](./guide/import-export.md)，导入前可预览并明确确认。
+- [脚本和 MongoDB 数据库工具](./guide/import-export.md#数据库工具)，包括集合脚本转储、逐步运行、归档备份与恢复，以及 CSV 导入导出。
 
-脚本、聚合和批量修改的规划见[路线图](./roadmap.md)。
+聚合和批量修改的规划见[路线图](./roadmap.md)。

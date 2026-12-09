@@ -15,7 +15,7 @@ BSON Desk is an independent Apache-2.0 desktop client for MongoDB. The public so
 - Matching totals and page navigation controls.
 - A complete-document inspector, MongoDB Extended JSON editing, insert, duplicate, and confirmed single-document deletion.
 - Read-only index metadata and up to 50 successful queries that can be restored or rerun.
-
 - [Extended JSON import and export](./guide/import-export.md), with import preview and confirmation.
+- [Scripts and MongoDB Database Tools](./guide/import-export.md#database-tools), including collection script dumps, step-by-step execution, archive backup and restore, and CSV transfer.
 
-See the [roadmap](./roadmap.md) for scripts, aggregation, and bulk changes.
+See the [roadmap](./roadmap.md) for aggregation and bulk changes.

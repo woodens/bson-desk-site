@@ -10,8 +10,8 @@ This is a statement of direction, not a release schedule. See [Features](./featu
 
 ## Not available yet
 
-- MongoDB Database Tools integration and CSV file transfer.
-- Script-file execution and an aggregation pipeline editor.
+- An aggregation pipeline editor and database-wide search.
+- Additional backup formats and maintenance workflows.
 - Saved query favorites, index management, SSH tunnels, and advanced TLS configuration.
 - Bulk write workflows, which need their own review and safeguards.
 
